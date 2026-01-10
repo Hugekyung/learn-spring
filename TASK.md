@@ -22,29 +22,29 @@
 
 ## 단계 0 — 전환 프로젝트 뼈대/규칙 만들기
 ### 산출물
-- [ ] 프로젝트 생성(Gradle, Java 21+)
-- [ ] 패키지/폴더 구조 확정
-- [ ] 공통 응답 포맷 + 글로벌 예외 처리 추가
-- [ ] 로깅 기본 세팅 + requestId(MDC) 세팅
-- [ ] docs/ 구조 만들고 "프로젝트 개요 README" 작성
-- [ ] Hello API + Health API
-- [ ] local 실행 가이드(도커 없이)
+- [x] 프로젝트 생성(Gradle, Java 21+)
+- [x] 패키지/폴더 구조 확정
+- [x] 공통 응답 포맷 + 글로벌 예외 처리 추가
+- [x] 로깅 기본 세팅 + requestId(MDC) 세팅
+- [x] docs/ 구조 만들고 "프로젝트 개요 README" 작성
+- [x] Hello API + Health API
+- [x] local 실행 가이드(도커 없이)
 
 ### docs
-- [ ] docs/README.md (프로젝트 소개, 실행법, 구조)
-- [ ] docs/common/README.md (응답/에러 포맷, 로깅)
+- [x] docs/README.md (프로젝트 소개, 실행법, 구조)
+- [x] docs/common/README.md (응답/에러 포맷, 로깅)
 
 ---
 
 ## 단계 1 — Java 실전 문법/패턴을 코드로 고정(유틸/공통)
 ### 산출물
-- [ ] 공통 Result/Optional/Exception 사용 패턴 정리
-- [ ] stream/groupingBy 예제 유틸 추가
-- [ ] equals/hashCode 예제(엔티티 아닌 VO)
-- [ ] 테스트: JUnit + AssertJ 기본 세팅 및 예제
+- [x] 공통 Result/Optional/Exception 사용 패턴 정리
+- [x] stream/groupingBy 예제 유틸 추가
+- [x] equals/hashCode 예제(엔티티 아닌 VO)
+- [x] 테스트: JUnit + AssertJ 기본 세팅 및 예제
 
 ### docs
-- [ ] docs/java/README.md (TS ↔ Java 차이 핵심 정리)
+- [x] docs/java/README.md (TS ↔ Java 차이 핵심 정리)
 
 ---
 
