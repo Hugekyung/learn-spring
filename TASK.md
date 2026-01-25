@@ -50,12 +50,12 @@
 
 ## 단계 2 — DI/Configuration/Bean/Proxy 감 잡기
 ### 산출물
-- [ ] @Configuration/@Bean vs @Component 차이 예제
-- [ ] 동일 인터페이스 구현체 2개 + @Primary/@Qualifier 예제
-- [ ] 순환참조 재현 + 해결(구조 개선) 예제
+- [x] @Configuration/@Bean vs @Component 차이 예제
+- [x] 동일 인터페이스 구현체 2개 + @Primary/@Qualifier 예제
+- [x] 순환참조 재현 + 해결(구조 개선) 예제
 
 ### docs
-- [ ] docs/di/README.md
+- [x] docs/di/README.md
 
 ---
 
